@@ -1,0 +1,23 @@
+>> model=openai/whisper-small device=mps dtype=torch.float16 target=12.0min
+>> 46 utterances, 12.20 min audio
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/479 [00:00<?, ?it/s]Loading weights:   0%|          | 2/479 [00:01<04:21,  1.83it/s]Loading weights:  72%|███████▏  | 346/479 [00:01<00:00, 395.98it/s]Loading weights: 100%|██████████| 479/479 [00:01<00:00, 371.49it/s]
+[transformers] Passing `generation_config` together with generation-related arguments=({'num_beams'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.
+[transformers] A custom logits processor of type <class 'transformers.generation.logits_process.SuppressTokensLogitsProcessor'> has been passed to `.generate()`, but it was also created in `.generate()`, given its parameterization. The custom <class 'transformers.generation.logits_process.SuppressTokensLogitsProcessor'> will take precedence. Please check the docstring of <class 'transformers.generation.logits_process.SuppressTokensLogitsProcessor'> to see related `.generate()` flags.
+[transformers] A custom logits processor of type <class 'transformers.generation.logits_process.SuppressTokensAtBeginLogitsProcessor'> has been passed to `.generate()`, but it was also created in `.generate()`, given its parameterization. The custom <class 'transformers.generation.logits_process.SuppressTokensAtBeginLogitsProcessor'> will take precedence. Please check the docstring of <class 'transformers.generation.logits_process.SuppressTokensAtBeginLogitsProcessor'> to see related `.generate()` flags.
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+[  0]  15.5s  REF: романтизмде гете фихте шлегель сияқты жазушылардан алынған м
+              HYP: Романтизм де геоты, фихты, шлейгіл сегті жазушылардан алымға
+[  1]  15.8s  REF: романтизмде гете фихте шлегель сияқты жазушылардан алынған м
+              HYP: Романтизмде, Гиоте, Фиқте, Шлейгельсіяқта жазушылар да ұналы
+[  2]  11.3s  REF: ол қысқартулар үшін санды белгілемеді олар қытайдың экономик
+              HYP: Олар қысқар тұлар үшін санды бәллемеді, олар қытайдың економ
+[ 10]  10.0s  REF: екі құрғақ ұнтақты араластырыңыз содан кейін таза ылғалды қо
+              HYP: Екі қорғақ үнтақты арластырыңыз, сәдан кейін таза, ылғалда қ
+[ 20]  25.9s  REF: жалпы алғанда менеджерлер бұрынғы әріптестеріне басшылық ете
+              HYP: Жалпы алғанды менеджірлер бұрыңы әрптестеріне башылығейте ба
+[ 30]  10.8s  REF: матаның тым ыстық болуына жол бермеңіз бұл қысқаруға немесе 
+              HYP: Матаның тым ыстық болуна жол бермейңс, бұл қысқаруа немесе к
+[ 40]  11.3s  REF: барлық оңтүстік африка ұлттық саябақтарындағыдай саябаққа кі
+              HYP: Парлығуңтыстығ африко-олтық сайвақтарындағдай сайваққа құрыд
+>> DONE 46 utts in 99.8s | RTF=0.136 | saved /Users/abzalbek/slm-abzalbek/asr_kk_audit/results/whisper-small.jsonl

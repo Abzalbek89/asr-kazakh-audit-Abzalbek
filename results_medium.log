@@ -1,0 +1,23 @@
+>> model=openai/whisper-medium device=mps dtype=torch.float16 target=12.0min
+>> 46 utterances, 12.20 min audio
+[transformers] `torch_dtype` is deprecated! Use `dtype` instead!
+Loading weights:   0%|          | 0/947 [00:00<?, ?it/s]Loading weights:   0%|          | 2/947 [00:00<03:44,  4.20it/s]Loading weights:  20%|█▉        | 185/947 [00:00<00:01, 418.61it/s]Loading weights:  30%|███       | 286/947 [00:00<00:01, 408.00it/s]Loading weights:  38%|███▊      | 359/947 [00:01<00:01, 405.56it/s]Loading weights:  44%|████▍     | 419/947 [00:01<00:01, 429.19it/s]Loading weights:  50%|█████     | 476/947 [00:01<00:01, 414.64it/s]Loading weights:  56%|█████▌    | 527/947 [00:01<00:01, 416.18it/s]Loading weights:  61%|██████    | 575/947 [00:01<00:00, 404.87it/s]Loading weights:  65%|██████▌   | 620/947 [00:01<00:01, 316.39it/s]Loading weights:  69%|██████▉   | 657/947 [00:01<00:00, 307.10it/s]Loading weights:  73%|███████▎  | 691/947 [00:02<00:00, 271.81it/s]Loading weights:  81%|████████  | 769/947 [00:02<00:00, 342.13it/s]Loading weights:  86%|████████▌ | 814/947 [00:02<00:00, 341.31it/s]Loading weights:  91%|█████████ | 859/947 [00:02<00:00, 342.90it/s]Loading weights:  95%|█████████▌| 904/947 [00:02<00:00, 355.53it/s]Loading weights: 100%|██████████| 947/947 [00:02<00:00, 355.48it/s]
+[transformers] Passing `generation_config` together with generation-related arguments=({'num_beams'}) is deprecated and will be removed in future versions. Please pass either a `generation_config` object OR all generation parameters explicitly, but not both.
+[transformers] A custom logits processor of type <class 'transformers.generation.logits_process.SuppressTokensLogitsProcessor'> has been passed to `.generate()`, but it was also created in `.generate()`, given its parameterization. The custom <class 'transformers.generation.logits_process.SuppressTokensLogitsProcessor'> will take precedence. Please check the docstring of <class 'transformers.generation.logits_process.SuppressTokensLogitsProcessor'> to see related `.generate()` flags.
+[transformers] A custom logits processor of type <class 'transformers.generation.logits_process.SuppressTokensAtBeginLogitsProcessor'> has been passed to `.generate()`, but it was also created in `.generate()`, given its parameterization. The custom <class 'transformers.generation.logits_process.SuppressTokensAtBeginLogitsProcessor'> will take precedence. Please check the docstring of <class 'transformers.generation.logits_process.SuppressTokensAtBeginLogitsProcessor'> to see related `.generate()` flags.
+[transformers] Ignoring clean_up_tokenization_spaces=True for BPE tokenizer WhisperTokenizer. The clean_up_tokenization post-processing step is designed for WordPiece tokenizers and is destructive for BPE (it strips spaces before punctuation). Set clean_up_tokenization_spaces=False to suppress this warning, or set clean_up_tokenization_spaces_for_bpe_even_though_it_will_corrupt_output=True to force cleanup anyway.
+[  0]  15.5s  REF: романтизмде гете фихте шлегель сияқты жазушылардан алынған м
+              HYP: Романтизімді, геті, фиғты, шілегел сияқты жазушылардың алыңғ
+[  1]  15.8s  REF: романтизмде гете фихте шлегель сияқты жазушылардан алынған м
+              HYP: Романтизымды, геті, фиқты, шлегел сияқты жазушыларды алынған
+[  2]  11.3s  REF: ол қысқартулар үшін санды белгілемеді олар қытайдың экономик
+              HYP: Олар қыскар толар үшін санды бәргілемеді. Олар Кытайдың экон
+[ 10]  10.0s  REF: екі құрғақ ұнтақты араластырыңыз содан кейін таза ылғалды қо
+              HYP: Екі құрғақ ұнтақты арыластырыңыз, сонан кейін таза, ылғалды 
+[ 20]  25.9s  REF: жалпы алғанда менеджерлер бұрынғы әріптестеріне басшылық ете
+              HYP: Жалпы алғанда менеджерлер бұрыңғы әріптестеріне басшылық ете
+[ 30]  10.8s  REF: матаның тым ыстық болуына жол бермеңіз бұл қысқаруға немесе 
+              HYP: Матаның тұм ыстық болуына жол бермеңіз. Бұл қысқаруа немесе 
+[ 40]  11.3s  REF: барлық оңтүстік африка ұлттық саябақтарындағыдай саябаққа кі
+              HYP: Барлығы ұнтыстық Африканы ұлтық сайыбақтарында қыдай, сайыба
+>> DONE 46 utts in 178.6s | RTF=0.244 | saved /Users/abzalbek/slm-abzalbek/asr_kk_audit/results/whisper-medium.jsonl
